@@ -27,7 +27,7 @@ export default function Login() {
     <div className="min-h-screen bg-[#F7F8FA] px-4 py-10">
       <div className="mx-auto w-full max-w-[420px]">
         <div className="mb-6 text-center">
-          <div className="mx-auto mb-3 h-12 w-12 rounded-2xl bg-blue-600" />
+          <img src="/logo.svg" alt="HRM" className="mx-auto mb-3 h-12 w-12" />
           <div className="text-xl font-semibold text-zinc-900">HRM PWA</div>
           <div className="mt-1 text-sm text-zinc-500">Masuk untuk akses absensi, pengajuan, payroll</div>
         </div>
